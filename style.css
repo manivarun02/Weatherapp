@@ -24,7 +24,7 @@ body {
   align-items: center;
   justify-content: flex-start;
   position: relative;
-  background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80');
+  background-image: url(./backgroung\ img.jpeg);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
